@@ -18,7 +18,7 @@ Identifier rapidement les entreprises financièrement saines vs celles à risque
 - **Data Processing** : Python (Google Colab)
 - **Sources de données** : 
   - INPI (6,2M ratios financiers)
-  - INSEE SIRENE (enrichissement entreprises/secteurs)
+  - INSEE SIRENE (enrichissement entreprises/secteurs) Stocker dans le cloud storage
 
 ---
 
